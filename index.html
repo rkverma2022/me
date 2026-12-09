@@ -66,6 +66,38 @@
     table.items td.logo { width: 30%; }
     .stats { grid-template-columns: repeat(2, 1fr); }
   }
+
+  /* ---- Match the reference theme (Jon Barron template look) ---- */
+  body { font-size: 14px; line-height: normal; color: #000; }
+  .page { max-width: 800px; padding: 20px 20px 40px; }
+  p { margin: 0 0 14px; }
+  h1.name { font-size: 32px; font-weight: 400; text-align: center; margin: 0 0 14px; line-height: normal; }
+  h2 { font-size: 22px; font-weight: 400; margin: 32px 0 8px; }
+  .intro { margin-top: 0; gap: 0; align-items: center; }
+  .intro .text { flex: 0 0 62%; padding-right: 2.5%; box-sizing: border-box; }
+  .intro .photo { flex: 1 1 auto; text-align: center; }
+  .photo img { width: 100%; max-width: 205px; aspect-ratio: 1; object-fit: cover; border-radius: 0; }
+  .photo .avatar { max-width: 205px; border-radius: 0; font-size: 60px; }
+  .links { text-align: center; margin: 0; }
+  ul.updates { padding-left: 24px; }
+  ul.updates li { margin-bottom: 4px; }
+  .title { font-size: 14px; font-weight: 700; }
+  .sub { color: #333; }
+  table.items td { padding: 14px 10px; }
+  .thumb { border-radius: 0; font-size: 13px; }
+  .thumb.icon { border: 0; background: transparent; }
+  .thumb.icon img { border-radius: 14px; }
+  table.apps td.logo img { border: 0; }
+  .badge { background: none; color: #555; padding: 0; margin-right: 10px; font-size: 14px; border-radius: 0; }
+  .stats { display: block; font-size: 14px; }
+  .stats div { display: inline; background: none; padding: 0; border-radius: 0; }
+  .stats div + div::before { content: "  \00b7  "; color: #888; white-space: pre; }
+  .stats b { color: #000; }
+  footer { font-size: 12px; }
+  @media (max-width: 640px) {
+    .intro .text { flex: 0 0 auto; padding-right: 0; }
+    .intro .photo { margin-bottom: 14px; }
+  }
 </style>
 </head>
 <body>
@@ -73,7 +105,7 @@
 
   <div class="intro">
     <div class="text">
-      <h1 class="name" style="text-align:left">Rajkumar Verma</h1>
+      <h1 class="name">Rajkumar Verma</h1>
       <p>I am working as an AI Engineer at <b>SHER DeepAI Research</b>, in the R&amp;D team focused on Explainable AI (XAI) and AI optimization. My work includes compressing trained AI models by up to 99.99% for tinyML, converting trained models into equivalent mathematical equations, and building systems that turn any model's inference into an explainable response for all stakeholders.</p>
       <p>I also contributed to the mathematical foundation of <b>SIF</b>, an O(1) screening method for understanding feature importance in any kind of AI model. Right now I am building <a href="#projects">proCaller</a>, a distributed AI agents system where phone numbers act as API endpoints, and <a href="#projects">Hacker IDE</a>, a role-based learning platform with an AI tutor.</p>
       <p>I completed my B.Tech in Computer Science and Technology at <b>IIEST Shibpur</b> (CGPA 8.10/10, 2021&ndash;2025). I learn fast, ship quickly, and love working at the edge of AI, systems and hardware.</p>
@@ -86,6 +118,7 @@
         <a href="https://procaller.sherdeepai.com/">proCaller</a> &nbsp;/&nbsp;
         <a href="https://compiler.sherdeepai.com/">Hacker IDE</a> &nbsp;/&nbsp;
         <a href="#apps">Apps</a> &nbsp;/&nbsp;
+        <a href="#badges">Badges</a> &nbsp;/&nbsp;
         <a href="#teaching">Lectures</a>
       </div>
     </div>
@@ -108,6 +141,7 @@
 
   <h2>Updates</h2>
   <ul class="updates">
+    <li><i>[Dec 2026]</i> Earned the Google DeepMind capstone badge, completing 10 badges on <a href="#badges">Google Skills</a> (Diamond League).</li>
     <li><i>[Dec 2026]</i> Portfolio updated with all live apps on Google Play and my lecture playlists.</li>
     <li><i>[Oct 2026]</i> Released a new update of <a href="https://play.google.com/store/apps/details?id=com.bidonad.subscribeyt">Subscribers</a> with better UI/UX and a messaging feature. The app has crossed 1K+ downloads with a 5.0 rating.</li>
     <li><i>[Jan 2026]</i> Launched <a href="https://play.google.com/store/apps/details?id=com.sherservices.aicaller">proCaller</a> on Google Play, with a live website at <a href="https://procaller.sherdeepai.com/">procaller.sherdeepai.com</a>.</li>
@@ -306,6 +340,21 @@
       </td>
     </tr>
   </table>
+
+  <h2 id="badges">Google Skills Badges</h2>
+  <p>Diamond League, 11,795 points, 10 badges on <a href="https://www.skills.google/public_profiles/9fa7990d-94f1-4b1b-ae1d-4a8335ea78dd">my Google Skills profile</a>.</p>
+  <ul class="updates">
+    <li><a href="https://www.skills.google/public_profiles/9fa7990d-94f1-4b1b-ae1d-4a8335ea78dd/badges/30189886">Google DeepMind: 08 Capstone: Develop Your Model for Real-World Impact</a> <i>(Dec 8, 2026)</i></li>
+    <li><a href="https://www.skills.google/public_profiles/9fa7990d-94f1-4b1b-ae1d-4a8335ea78dd/badges/30045408">Google DeepMind: 07 Accelerate Your Model</a> <i>(Dec 1, 2026)</i></li>
+    <li><a href="https://www.skills.google/public_profiles/9fa7990d-94f1-4b1b-ae1d-4a8335ea78dd/badges/29595382">Google DeepMind: 05 Fine-Tune Your Model</a> <i>(Nov 12, 2026)</i></li>
+    <li><a href="https://www.skills.google/public_profiles/9fa7990d-94f1-4b1b-ae1d-4a8335ea78dd/badges/29416771">Google DeepMind: 04 Discover The Transformer Architecture</a> <i>(Nov 5, 2026)</i></li>
+    <li><a href="https://www.skills.google/public_profiles/9fa7990d-94f1-4b1b-ae1d-4a8335ea78dd/badges/29207326">Google DeepMind: 03 Design And Train Neural Networks</a> <i>(Oct 28, 2026)</i></li>
+    <li><a href="https://www.skills.google/public_profiles/9fa7990d-94f1-4b1b-ae1d-4a8335ea78dd/badges/29028799">Google DeepMind: 02 Represent Your Language Data</a> <i>(Oct 22, 2026)</i></li>
+    <li><a href="https://www.skills.google/public_profiles/9fa7990d-94f1-4b1b-ae1d-4a8335ea78dd/badges/28980214">Google DeepMind: 01 Build Your Own Small Language Model</a> <i>(Oct 20, 2026)</i></li>
+    <li><a href="https://www.skills.google/public_profiles/9fa7990d-94f1-4b1b-ae1d-4a8335ea78dd/badges/28909580">Google DeepMind: Train A Small Language Model</a> <i>(Oct 16, 2026)</i></li>
+    <li><a href="https://www.skills.google/public_profiles/9fa7990d-94f1-4b1b-ae1d-4a8335ea78dd/badges/28905464">Prompt Design in Agent Platform</a> <i>(Oct 16, 2026)</i></li>
+    <li><a href="https://www.skills.google/public_profiles/9fa7990d-94f1-4b1b-ae1d-4a8335ea78dd/badges/28880894">Explore Generative AI in Agent Platform</a> <i>(Oct 15, 2026)</i></li>
+  </ul>
 
   <h2>Awards &amp; Recognition</h2>
   <ul class="updates">
